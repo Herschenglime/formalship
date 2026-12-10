@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Nix / direnv
+.direnv/
+result
+
+# Editors and OS
+.vscode/
+.DS_Store
+
+# Default output of the commands
+out/

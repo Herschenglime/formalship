@@ -1,0 +1,18 @@
+// Legend: . water  # land  H home port (refuel)  F fuel port (refuel)
+//         M mine   E enemy ship (start cell)  a,b.. pickups  A,B.. matching drop-offs
+// Old default map, from before ports became dead ends. Its ports are open water the ship can
+// sail through, so load it with dead_end_ports=False (--open-ports).
+// Designed so every leg between refuel ports is <= 6 moves (18 fuel / 3 rough-sea cost)
+H . . . # # . . a .
+. . . . # # . . . M
+. . . . . . . F . .
+. E . F M . . . . .
+. . . . . . # # . .
+. . . . . M # # . .
+b . M . . . . . . F
+. . F . . E . . . .
+. . . . . . . . M .
+. . . B . . . . . A
+
+// Enemy 1 (the lower E) patrols row 7, columns 4-6 when --patrol is on.
+patrol 1: 7,4 7,5 7,6

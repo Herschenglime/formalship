@@ -1,0 +1,403 @@
+{
+ "scan_cost": [
+  {
+   "label": "scan_cost 0",
+   "tank": 18,
+   "solve_seconds": 10.433944978998625,
+   "episodes": 1000,
+   "success_rate": 0.747,
+   "outcomes": {
+    "success": 747,
+    "captured": 253
+   },
+   "mean_steps": 85.299,
+   "mean_fuel": 154.658,
+   "mean_scans": 14.993,
+   "bound": 0.2830038808065065,
+   "achieved": 0.2812738449625885,
+   "scanned_from": [
+    [
+     4,
+     1,
+     8337
+    ],
+    [
+     8,
+     1,
+     6656
+    ]
+   ],
+   "value": 0
+  },
+  {
+   "label": "scan_cost 1",
+   "tank": 18,
+   "solve_seconds": 10.6530866840003,
+   "episodes": 1000,
+   "success_rate": 0.699,
+   "outcomes": {
+    "success": 699,
+    "captured": 301
+   },
+   "mean_steps": 83.577,
+   "mean_fuel": 176.473,
+   "mean_scans": 6.071,
+   "bound": 0.2606851935583861,
+   "achieved": 0.263041778109607,
+   "scanned_from": [
+    [
+     4,
+     1,
+     2870
+    ],
+    [
+     7,
+     0,
+     948
+    ],
+    [
+     8,
+     2,
+     2189
+    ],
+    [
+     8,
+     3,
+     6
+    ],
+    [
+     8,
+     4,
+     58
+    ]
+   ],
+   "value": 1
+  },
+  {
+   "label": "scan_cost 2",
+   "tank": 18,
+   "solve_seconds": 10.487663906998932,
+   "episodes": 1000,
+   "success_rate": 0.633,
+   "outcomes": {
+    "captured": 367,
+    "success": 633
+   },
+   "mean_steps": 79.858,
+   "mean_fuel": 174.019,
+   "mean_scans": 8.249,
+   "bound": 0.2463671888144392,
+   "achieved": 0.23772283029476846,
+   "scanned_from": [
+    [
+     4,
+     1,
+     1882
+    ],
+    [
+     7,
+     0,
+     1112
+    ],
+    [
+     8,
+     2,
+     856
+    ],
+    [
+     8,
+     5,
+     4399
+    ]
+   ],
+   "value": 2
+  },
+  {
+   "label": "scan_cost 4",
+   "tank": 18,
+   "solve_seconds": 10.353129187999002,
+   "episodes": 1000,
+   "success_rate": 0.586,
+   "outcomes": {
+    "captured": 414,
+    "success": 586
+   },
+   "mean_steps": 77.447,
+   "mean_fuel": 183.668,
+   "mean_scans": 7.99,
+   "bound": 0.2183977506318776,
+   "achieved": 0.21505316169360897,
+   "scanned_from": [
+    [
+     4,
+     1,
+     1931
+    ],
+    [
+     7,
+     0,
+     1151
+    ],
+    [
+     8,
+     5,
+     4908
+    ]
+   ],
+   "value": 4
+  },
+  {
+   "label": "scan_cost 8",
+   "tank": 18,
+   "solve_seconds": 10.14059540299786,
+   "episodes": 1000,
+   "success_rate": 0.595,
+   "outcomes": {
+    "captured": 405,
+    "success": 595
+   },
+   "mean_steps": 75.582,
+   "mean_fuel": 213.744,
+   "mean_scans": 8.293,
+   "bound": 0.21723784169017066,
+   "achieved": 0.22248057140961833,
+   "scanned_from": [
+    [
+     4,
+     1,
+     1010
+    ],
+    [
+     7,
+     0,
+     1676
+    ],
+    [
+     8,
+     5,
+     5607
+    ]
+   ],
+   "value": 8
+  }
+ ],
+ "detection_prob": [
+  {
+   "label": "detection_prob 0.25",
+   "tank": 18,
+   "solve_seconds": 9.125761716997658,
+   "episodes": 1000,
+   "success_rate": 0.508,
+   "outcomes": {
+    "captured": 492,
+    "success": 508
+   },
+   "mean_steps": 65.382,
+   "mean_fuel": 137.934,
+   "mean_scans": 4.957,
+   "bound": 0.20680848905478094,
+   "achieved": 0.20545444125897494,
+   "scanned_from": [
+    [
+     4,
+     1,
+     2295
+    ],
+    [
+     8,
+     2,
+     1447
+    ],
+    [
+     8,
+     5,
+     1215
+    ]
+   ],
+   "value": 0.25
+  },
+  {
+   "label": "detection_prob 0.5",
+   "tank": 18,
+   "solve_seconds": 9.953215170000476,
+   "episodes": 1000,
+   "success_rate": 0.601,
+   "outcomes": {
+    "success": 601,
+    "captured": 399
+   },
+   "mean_steps": 75.333,
+   "mean_fuel": 155.471,
+   "mean_scans": 8.465,
+   "bound": 0.2275977889965305,
+   "achieved": 0.22998894264377218,
+   "scanned_from": [
+    [
+     4,
+     1,
+     3310
+    ],
+    [
+     7,
+     0,
+     166
+    ],
+    [
+     8,
+     2,
+     535
+    ],
+    [
+     8,
+     3,
+     212
+    ],
+    [
+     8,
+     4,
+     756
+    ],
+    [
+     8,
+     5,
+     3486
+    ]
+   ],
+   "value": 0.5
+  },
+  {
+   "label": "detection_prob 0.7",
+   "tank": 18,
+   "solve_seconds": 10.363950323997415,
+   "episodes": 1000,
+   "success_rate": 0.678,
+   "outcomes": {
+    "success": 678,
+    "captured": 322
+   },
+   "mean_steps": 82.318,
+   "mean_fuel": 171.167,
+   "mean_scans": 8.254,
+   "bound": 0.2451944330927348,
+   "achieved": 0.25450074477874596,
+   "scanned_from": [
+    [
+     4,
+     1,
+     2714
+    ],
+    [
+     7,
+     0,
+     836
+    ],
+    [
+     8,
+     2,
+     2280
+    ],
+    [
+     8,
+     5,
+     2424
+    ]
+   ],
+   "value": 0.7
+  },
+  {
+   "label": "detection_prob 0.85",
+   "tank": 18,
+   "solve_seconds": 10.606590963998315,
+   "episodes": 1000,
+   "success_rate": 0.699,
+   "outcomes": {
+    "success": 699,
+    "captured": 301
+   },
+   "mean_steps": 83.577,
+   "mean_fuel": 176.473,
+   "mean_scans": 6.071,
+   "bound": 0.2606851935583861,
+   "achieved": 0.263041778109607,
+   "scanned_from": [
+    [
+     4,
+     1,
+     2870
+    ],
+    [
+     7,
+     0,
+     948
+    ],
+    [
+     8,
+     2,
+     2189
+    ],
+    [
+     8,
+     3,
+     6
+    ],
+    [
+     8,
+     4,
+     58
+    ]
+   ],
+   "value": 0.85
+  },
+  {
+   "label": "detection_prob 1.0",
+   "tank": 18,
+   "solve_seconds": 11.521396072999778,
+   "episodes": 1000,
+   "success_rate": 0.721,
+   "outcomes": {
+    "success": 721,
+    "captured": 279
+   },
+   "mean_steps": 84.835,
+   "mean_fuel": 180.615,
+   "mean_scans": 4.937,
+   "bound": 0.2801313073981807,
+   "achieved": 0.26997375217422903,
+   "scanned_from": [
+    [
+     4,
+     1,
+     2149
+    ],
+    [
+     7,
+     0,
+     136
+    ],
+    [
+     8,
+     2,
+     2652
+    ]
+   ],
+   "value": 1.0
+  }
+ ],
+ "no_radar": {
+  "label": "no radar",
+  "tank": 18,
+  "solve_seconds": 6.725887122000131,
+  "episodes": 1000,
+  "success_rate": 0.466,
+  "outcomes": {
+   "success": 466,
+   "captured": 534
+  },
+  "mean_steps": 56.609,
+  "mean_fuel": 124.461,
+  "mean_scans": 0.0,
+  "bound": 0.19651026890380482,
+  "achieved": 0.20419219013665543,
+  "scanned_from": []
+ }
+}

@@ -1,0 +1,37 @@
+[project]
+name = "formalship"
+version = "0.1.0"
+description = "Mission planning for a fuel-limited ship: product MDPs, almost-sure reachability, MaxSat and POMCP"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pillow>=10.1",
+    "scipy>=1.11",
+    "pygame-ce>=2.5",
+]
+
+[project.scripts]
+# `uv run formalship --help` lists the subcommands. To rename the
+# command, change this name and PROG in src/formalship/cli.py.
+formalship = "formalship.cli:main"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/formalship"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]

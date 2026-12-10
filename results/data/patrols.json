@@ -1,0 +1,58 @@
+[
+ {
+  "label": "radar",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.15,
+  "outcomes": {
+   "captured": 85,
+   "success": 15
+  },
+  "mean_steps": 167.88,
+  "mean_fuel": 311.06,
+  "mean_scans": 28.54,
+  "mean_deliveries": 0.94
+ },
+ {
+  "label": "no radar",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.07,
+  "outcomes": {
+   "captured": 61,
+   "timeout": 32,
+   "success": 7
+  },
+  "mean_steps": 365.8,
+  "mean_fuel": 743.59,
+  "mean_scans": 0.0,
+  "mean_deliveries": 0.78
+ },
+ {
+  "label": "told every threat",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.53,
+  "outcomes": {
+   "success": 53,
+   "captured": 47
+  },
+  "mean_steps": 158.39,
+  "mean_fuel": 289.33,
+  "mean_scans": 32.16,
+  "mean_deliveries": 1.57
+ },
+ {
+  "label": "radar, no guidance",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.0,
+  "outcomes": {
+   "timeout": 100
+  },
+  "mean_steps": 600.0,
+  "mean_fuel": 1269.46,
+  "mean_scans": 24.0,
+  "mean_deliveries": 0.0
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "label": "radar",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.92,
+  "outcomes": {
+   "success": 92,
+   "captured": 8
+  },
+  "mean_steps": 132.11,
+  "mean_fuel": 240.11,
+  "mean_scans": 35.79,
+  "mean_deliveries": 1.84
+ },
+ {
+  "label": "no radar",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.19,
+  "outcomes": {
+   "success": 19,
+   "captured": 81
+  },
+  "mean_steps": 118.74,
+  "mean_fuel": 233.1,
+  "mean_scans": 0.0,
+  "mean_deliveries": 0.68
+ },
+ {
+  "label": "told every threat",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 1.0,
+  "outcomes": {
+   "success": 100
+  },
+  "mean_steps": 98.39,
+  "mean_fuel": 197.52,
+  "mean_scans": 15.49,
+  "mean_deliveries": 2.0
+ },
+ {
+  "label": "radar, no guidance",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.0,
+  "outcomes": {
+   "timeout": 100
+  },
+  "mean_steps": 600.0,
+  "mean_fuel": 1286.98,
+  "mean_scans": 24.09,
+  "mean_deliveries": 0.0
+ },
+ {
+  "label": "radar, 100-unit tank",
+  "tank": 100,
+  "episodes": 100,
+  "success_rate": 0.91,
+  "outcomes": {
+   "success": 91,
+   "captured": 9
+  },
+  "mean_steps": 90.92,
+  "mean_fuel": 164.24,
+  "mean_scans": 24.58,
+  "mean_deliveries": 1.83
+ },
+ {
+  "label": "radar, default map",
+  "tank": 18,
+  "episodes": 100,
+  "success_rate": 0.9,
+  "outcomes": {
+   "captured": 10,
+   "success": 90
+  },
+  "mean_steps": 124.41,
+  "mean_fuel": 226.79,
+  "mean_scans": 32.71,
+  "mean_deliveries": 1.81
+ }
+]

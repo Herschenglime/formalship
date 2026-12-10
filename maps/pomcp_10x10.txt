@@ -1,0 +1,16 @@
+// POMCP experiment map: three enemy ships and three mines.
+// Based on default_10x10.txt; the extra enemy is at row 8, column 7.
+// Legend: . water  # land  H home  F fuel  M mine  E enemy  a pickup  A drop-off
+H # . # F # . # a #
+. . . . . . . . . F
+# . # . . M . . . #
+b . F # . . . M . .
+# . # . . E . . . #
+. . . . . . . . . A
+# . . . E . . # F #
+F . . . . # . . # .
+# . . . . F # E . .
+. . M # B # . . . .
+
+// Enemy 1 (the lower original E) patrols row 6, columns 3-5 when --patrol is on.
+patrol 1: 6,3 6,4 6,5

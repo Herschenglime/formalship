@@ -1,0 +1,49 @@
+[
+ {
+  "policy": "Min-fuel",
+  "missions": 1000,
+  "outcomes": {
+   "success": 1000
+  },
+  "steps": 82.036,
+  "fuel": 180.303
+ },
+ {
+  "policy": "Softmax",
+  "missions": 1000,
+  "outcomes": {
+   "success": 1000
+  },
+  "steps": 93.218,
+  "fuel": 191.709
+ },
+ {
+  "policy": "APre witness",
+  "missions": 1000,
+  "outcomes": {
+   "success": 1000
+  },
+  "steps": 82.296,
+  "fuel": 180.884
+ },
+ {
+  "policy": "Greedy + refuel",
+  "missions": 1000,
+  "outcomes": {
+   "captured": 180,
+   "success": 428,
+   "stranded": 392
+  },
+  "steps": 76.30373831775701,
+  "fuel": 166.99065420560748
+ },
+ {
+  "policy": "Greedy nearest",
+  "missions": 1000,
+  "outcomes": {
+   "stranded": 1000
+  },
+  "steps": null,
+  "fuel": null
+ }
+]

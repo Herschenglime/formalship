@@ -1,0 +1,29 @@
+GIMP Palette
+Name: formalship
+Columns: 8
+# name, then the character that stands for the colour in ASCII sprites
+ 20  24  46	ink K
+ 62  72 104	slate N
+122 138 164	steel G
+194 208 224	light-steel L
+250 250 244	white W
+ 28  78 170	deep-water D
+ 40 116 222	water U
+ 96 184 250	wave C
+176 236 255	foam F
+ 36 122  62	dark-green g
+ 74 182  84	green v
+156 226 104	light-green l
+255 212  92	yellow y
+242 132  42	orange o
+222  52  52	red r
+134  30  52	dark-red m
+214 166 104	light-wood t
+158 100  52	wood w
+ 96  56  30	dark-wood d
+236 206 140	sand s
+196 160  98	dark-sand S
+170 176 182	concrete c
+110 118 128	dark-concrete n
+ 34 150 150	teal e
+ 20 100 104	dark-teal E

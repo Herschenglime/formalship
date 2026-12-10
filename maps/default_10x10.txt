@@ -1,0 +1,18 @@
+// Legend: . water  # land  H home port (refuel)  F fuel port (refuel)
+//         M mine   E enemy ship (start cell)  a,b.. pickups  A,B.. matching drop-offs
+// Every port is a dead end: one water neighbour (its entrance), the rest land or the map edge.
+// Each pickup and drop-off shares its entrance with a fuel port (or home), and every leg between
+// refuel ports is <= 6 moves (18 fuel / 3 rough-sea cost), so success can be guaranteed.
+H # . # F # . # a #
+. . . . . . . . . F
+# . # . . M . . . #
+b . F # . . . M . .
+# . # . . E . . . #
+. . . . . . . . . A
+# . . . E . . # F #
+F . . . . # . . # .
+# . . . . F # . . .
+. . M # B # . . . .
+
+// Enemy 1 (the lower E) patrols row 6, columns 3-5 when --patrol is on.
+patrol 1: 6,3 6,4 6,5

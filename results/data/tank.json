@@ -1,0 +1,383 @@
+[
+ {
+  "map": "default",
+  "tank": 9,
+  "guaranteed": false,
+  "predicted": 0.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "timeout": 1000
+   },
+   "steps": null,
+   "fuel": null
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 1000
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "default",
+  "tank": 10,
+  "guaranteed": false,
+  "predicted": 0.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "timeout": 1000
+   },
+   "steps": null,
+   "fuel": null
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 1000
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "default",
+  "tank": 11,
+  "guaranteed": false,
+  "predicted": 0.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "timeout": 1000
+   },
+   "steps": null,
+   "fuel": null
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 1000
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "default",
+  "tank": 12,
+  "guaranteed": false,
+  "predicted": 0.00013080453885799505,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 993,
+    "mine": 6,
+    "captured": 1
+   },
+   "steps": null,
+   "fuel": null
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 1000
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "default",
+  "tank": 13,
+  "guaranteed": false,
+  "predicted": 0.13611294676835886,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 828,
+    "success": 142,
+    "captured": 4,
+    "mine": 26
+   },
+   "steps": 105.56338028169014,
+   "fuel": 229.3661971830986
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 1000
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "default",
+  "tank": 14,
+  "guaranteed": false,
+  "predicted": 0.7589892404043271,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 746,
+    "stranded": 254
+   },
+   "steps": 102.41018766756032,
+   "fuel": 224.38203753351206
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 778,
+    "captured": 150,
+    "success": 72
+   },
+   "steps": 87.94444444444444,
+   "fuel": 189.875
+  }
+ },
+ {
+  "map": "default",
+  "tank": 15,
+  "guaranteed": false,
+  "predicted": 0.984114709853597,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 986,
+    "stranded": 14
+   },
+   "steps": 101.86409736308316,
+   "fuel": 223.86105476673427
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 531,
+    "captured": 179,
+    "success": 290
+   },
+   "steps": 83.8551724137931,
+   "fuel": 183.05517241379312
+  }
+ },
+ {
+  "map": "default",
+  "tank": 16,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 100.572,
+   "fuel": 221.077
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "stranded": 338,
+    "captured": 186,
+    "success": 476
+   },
+   "steps": 81.49579831932773,
+   "fuel": 178.38025210084032
+  }
+ },
+ {
+  "map": "default",
+  "tank": 17,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 85.55,
+   "fuel": 188.009
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 208,
+    "stranded": 540,
+    "success": 252
+   },
+   "steps": 77.91269841269842,
+   "fuel": 171.07142857142858
+  }
+ },
+ {
+  "map": "default",
+  "tank": 18,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 82.036,
+   "fuel": 180.303
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 180,
+    "success": 428,
+    "stranded": 392
+   },
+   "steps": 76.30373831775701,
+   "fuel": 166.99065420560748
+  }
+ },
+ {
+  "map": "default",
+  "tank": 19,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 78.47,
+   "fuel": 172.509
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 228,
+    "stranded": 205,
+    "success": 567
+   },
+   "steps": 74.15873015873017,
+   "fuel": 162.60141093474428
+  }
+ },
+ {
+  "map": "default",
+  "tank": 20,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 75.134,
+   "fuel": 165.202
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 226,
+    "success": 712,
+    "stranded": 62
+   },
+   "steps": 74.01123595505618,
+   "fuel": 162.52668539325842
+  }
+ },
+ {
+  "map": "default",
+  "tank": 21,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 74.094,
+   "fuel": 162.906
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 223,
+    "stranded": 223,
+    "success": 554
+   },
+   "steps": 73.47653429602889,
+   "fuel": 161.6101083032491
+  }
+ },
+ {
+  "map": "default",
+  "tank": 22,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 72.882,
+   "fuel": 160.213
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 368,
+    "stranded": 210,
+    "success": 422
+   },
+   "steps": 72.81042654028435,
+   "fuel": 159.83412322274881
+  }
+ },
+ {
+  "map": "default",
+  "tank": 23,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 72.302,
+   "fuel": 158.941
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 391,
+    "stranded": 202,
+    "success": 407
+   },
+   "steps": 70.50614250614251,
+   "fuel": 154.82309582309583
+  }
+ },
+ {
+  "map": "default",
+  "tank": 24,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 1000,
+   "outcomes": {
+    "success": 1000
+   },
+   "steps": 70.956,
+   "fuel": 155.978
+  },
+  "heuristic": {
+   "missions": 1000,
+   "outcomes": {
+    "captured": 360,
+    "success": 389,
+    "stranded": 251
+   },
+   "steps": 69.30591259640103,
+   "fuel": 152.18251928020567
+  }
+ }
+]

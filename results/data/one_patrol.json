@@ -1,0 +1,124 @@
+[
+ {
+  "label": "belief MDP, radar",
+  "tank": 18,
+  "solve_seconds": 10.79603287399732,
+  "episodes": 1000,
+  "success_rate": 0.699,
+  "outcomes": {
+   "success": 699,
+   "captured": 301
+  },
+  "mean_steps": 83.577,
+  "mean_fuel": 176.473,
+  "mean_scans": 6.071,
+  "bound": 0.2606851935583861,
+  "achieved": 0.263041778109607,
+  "scanned_from": [
+   [
+    4,
+    1,
+    2870
+   ],
+   [
+    7,
+    0,
+    948
+   ],
+   [
+    8,
+    2,
+    2189
+   ],
+   [
+    8,
+    3,
+    6
+   ],
+   [
+    8,
+    4,
+    58
+   ]
+  ]
+ },
+ {
+  "label": "belief MDP, no radar",
+  "tank": 18,
+  "solve_seconds": 10.117753377002373,
+  "episodes": 1000,
+  "success_rate": 0.466,
+  "outcomes": {
+   "success": 466,
+   "captured": 534
+  },
+  "mean_steps": 56.609,
+  "mean_fuel": 124.461,
+  "mean_scans": 0.0,
+  "bound": 0.19651026890380482,
+  "achieved": 0.20419219013665543,
+  "scanned_from": []
+ },
+ {
+  "label": "POMCP, radar",
+  "tank": 18,
+  "episodes": 200,
+  "success_rate": 0.5,
+  "outcomes": {
+   "success": 100,
+   "captured": 100
+  },
+  "mean_steps": 132.555,
+  "mean_fuel": 247.54,
+  "mean_scans": 26.495,
+  "mean_deliveries": 1.745
+ },
+ {
+  "label": "POMCP, no radar",
+  "tank": 18,
+  "episodes": 200,
+  "success_rate": 0.43,
+  "outcomes": {
+   "captured": 114,
+   "success": 86
+  },
+  "mean_steps": 118.41,
+  "mean_fuel": 243.075,
+  "mean_scans": 0.0,
+  "mean_deliveries": 1.635
+ },
+ {
+  "label": "POMCP, told the position",
+  "tank": 18,
+  "episodes": 200,
+  "success_rate": 0.77,
+  "outcomes": {
+   "success": 154,
+   "captured": 46
+  },
+  "mean_steps": 123.23,
+  "mean_fuel": 231.41,
+  "mean_scans": 24.99,
+  "mean_deliveries": 1.93
+ },
+ {
+  "label": "MDP, patrol visible",
+  "missions": 1000,
+  "outcomes": {
+   "success": 1000
+  },
+  "steps": 106.936,
+  "fuel": 214.697
+ },
+ {
+  "label": "refuel heuristic, patrol visible",
+  "missions": 1000,
+  "outcomes": {
+   "captured": 419,
+   "stranded": 411,
+   "success": 170
+  },
+  "steps": 77.93529411764706,
+  "fuel": 168.48823529411766
+ }
+]

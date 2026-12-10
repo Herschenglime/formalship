@@ -1,0 +1,170 @@
+{
+ "scan_cost": [
+  {
+   "label": "scan_cost 0",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9833333333333333,
+   "outcomes": {
+    "success": 59,
+    "captured": 1
+   },
+   "mean_steps": 141.03333333333333,
+   "mean_fuel": 210.21666666666667,
+   "mean_scans": 41.016666666666666,
+   "mean_deliveries": 1.9833333333333334,
+   "value": 0
+  },
+  {
+   "label": "scan_cost 1",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9666666666666667,
+   "outcomes": {
+    "success": 58,
+    "captured": 2
+   },
+   "mean_steps": 137.56666666666666,
+   "mean_fuel": 251.0,
+   "mean_scans": 36.85,
+   "mean_deliveries": 1.9333333333333333,
+   "value": 1
+  },
+  {
+   "label": "scan_cost 2",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9666666666666667,
+   "outcomes": {
+    "success": 58,
+    "captured": 2
+   },
+   "mean_steps": 145.3,
+   "mean_fuel": 303.1166666666667,
+   "mean_scans": 33.5,
+   "mean_deliveries": 1.95,
+   "value": 2
+  },
+  {
+   "label": "scan_cost 4",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9833333333333333,
+   "outcomes": {
+    "success": 59,
+    "captured": 1
+   },
+   "mean_steps": 156.98333333333332,
+   "mean_fuel": 381.15,
+   "mean_scans": 27.733333333333334,
+   "mean_deliveries": 1.9666666666666666,
+   "value": 4
+  },
+  {
+   "label": "scan_cost 8",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.8333333333333334,
+   "outcomes": {
+    "success": 50,
+    "captured": 10
+   },
+   "mean_steps": 141.26666666666668,
+   "mean_fuel": 390.9166666666667,
+   "mean_scans": 16.833333333333332,
+   "mean_deliveries": 1.75,
+   "value": 8
+  }
+ ],
+ "detection_prob": [
+  {
+   "label": "detection_prob 0.5",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.8333333333333334,
+   "outcomes": {
+    "captured": 10,
+    "success": 50
+   },
+   "mean_steps": 144.2,
+   "mean_fuel": 254.0,
+   "mean_scans": 43.68333333333333,
+   "mean_deliveries": 1.7166666666666666,
+   "value": 0.5
+  },
+  {
+   "label": "detection_prob 0.7",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9666666666666667,
+   "outcomes": {
+    "success": 58,
+    "captured": 2
+   },
+   "mean_steps": 145.68333333333334,
+   "mean_fuel": 259.85,
+   "mean_scans": 42.96666666666667,
+   "mean_deliveries": 1.9333333333333333,
+   "value": 0.7
+  },
+  {
+   "label": "detection_prob 0.85",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9666666666666667,
+   "outcomes": {
+    "success": 58,
+    "captured": 2
+   },
+   "mean_steps": 137.56666666666666,
+   "mean_fuel": 251.0,
+   "mean_scans": 36.85,
+   "mean_deliveries": 1.9333333333333333,
+   "value": 0.85
+  },
+  {
+   "label": "detection_prob 0.95",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9833333333333333,
+   "outcomes": {
+    "success": 59,
+    "captured": 1
+   },
+   "mean_steps": 132.45,
+   "mean_fuel": 244.63333333333333,
+   "mean_scans": 31.966666666666665,
+   "mean_deliveries": 1.9666666666666666,
+   "value": 0.95
+  },
+  {
+   "label": "detection_prob 1.0",
+   "tank": 18,
+   "episodes": 60,
+   "success_rate": 0.9833333333333333,
+   "outcomes": {
+    "success": 59,
+    "captured": 1
+   },
+   "mean_steps": 128.05,
+   "mean_fuel": 239.61666666666667,
+   "mean_scans": 29.133333333333333,
+   "mean_deliveries": 1.9666666666666666,
+   "value": 1.0
+  }
+ ],
+ "no_radar": {
+  "label": "no radar",
+  "tank": 18,
+  "episodes": 60,
+  "success_rate": 0.15,
+  "outcomes": {
+   "success": 9,
+   "captured": 51
+  },
+  "mean_steps": 103.3,
+  "mean_fuel": 202.58333333333334,
+  "mean_scans": 0.0,
+  "mean_deliveries": 0.5833333333333334
+ }
+}

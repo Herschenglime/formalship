@@ -1,0 +1,145 @@
+[
+ {
+  "map": "Map 1",
+  "tank": 24,
+  "guaranteed": false,
+  "predicted": 0.8028420542247114,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "success": 410,
+    "stranded": 86,
+    "captured": 4
+   },
+   "steps": 280.8048780487805,
+   "fuel": 616.7634146341463
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "stranded": 272,
+    "captured": 228
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "Map 2",
+  "tank": 24,
+  "guaranteed": false,
+  "predicted": 0.802842055518599,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "stranded": 108,
+    "success": 392
+   },
+   "steps": 152.29591836734693,
+   "fuel": 334.23979591836735
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "stranded": 420,
+    "captured": 80
+   },
+   "steps": null,
+   "fuel": null
+  }
+ },
+ {
+  "map": "Map 3",
+  "tank": 24,
+  "guaranteed": false,
+  "predicted": 0.9968025597041003,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "success": 500
+   },
+   "steps": 95.66,
+   "fuel": 210.368
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "stranded": 138,
+    "success": 362
+   },
+   "steps": 83.80662983425414,
+   "fuel": 183.94751381215468
+  }
+ },
+ {
+  "map": "Map 1",
+  "tank": 27,
+  "guaranteed": false,
+  "predicted": 0.9998720036623355,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "success": 500
+   },
+   "steps": 175.176,
+   "fuel": 382.63
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "stranded": 247,
+    "captured": 206,
+    "success": 47
+   },
+   "steps": 82.80851063829788,
+   "fuel": 181.19148936170214
+  }
+ },
+ {
+  "map": "Map 2",
+  "tank": 27,
+  "guaranteed": false,
+  "predicted": 0.9998720040930938,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "success": 500
+   },
+   "steps": 142.676,
+   "fuel": 313.652
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "success": 428,
+    "stranded": 40,
+    "captured": 32
+   },
+   "steps": 93.90186915887851,
+   "fuel": 206.27570093457945
+  }
+ },
+ {
+  "map": "Map 3",
+  "tank": 27,
+  "guaranteed": true,
+  "predicted": 1.0,
+  "planner": {
+   "missions": 500,
+   "outcomes": {
+    "success": 500
+   },
+   "steps": 79.376,
+   "fuel": 174.552
+  },
+  "heuristic": {
+   "missions": 500,
+   "outcomes": {
+    "success": 343,
+    "stranded": 157
+   },
+   "steps": 66.40816326530613,
+   "fuel": 145.46064139941691
+  }
+ }
+]
